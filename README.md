@@ -35,9 +35,23 @@
    * Explain why it's essential for new engineers (in your own words)
 
 **Answer:** 
-*TYPE_YOUR_ANSWER_HERE*
+Command 1: mkdir
+
+Function:
+mkdir creates new directories in the filesystem.
+
+Why it’s essential for new engineers:
+New engineers need to stay organized as they work with multiple projects and files. mkdir helps them structure their workspace, create project folders, and manage files efficiently. It builds good habits for maintaining clean and understandable directory structures in real-world environments.
+
+Command 2: nano
+
+Function:
+nano is a command-line text editor used to create or edit files directly from the terminal.
+
+Why it’s essential for new engineers:
+New engineers must be able to edit configuration files, scripts, and logs even when no graphical interface is available. nano is beginner-friendly and helps students get comfortable editing files in real Linux environments, which is crucial for troubleshooting and system administration.
 
 2. After one and a half years in the ISNE program, what advice would you give to prospective ISNE students? (Minimum 50 words)
 
 **Answer:** 
-*TYPE_YOUR_ANSWER_HERE*
+Prospective ISNE students should be ready to stay curious and hands-on. The program combines hardware, software, networking, and cybersecurity, so practice is just as important as lectures. Don’t be afraid to ask questions or experiment with labs. Start building good habits early—organize your projects, review concepts regularly, and take advantage of professors’ office hours. Most importantly, stay patient and consistent; the material can feel challenging, but everything connects over time and becomes incredibly rewarding.
